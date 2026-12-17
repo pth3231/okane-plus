@@ -6,7 +6,7 @@ Design spec: `docs/superpowers/specs/2026-12-15-okane-plus-design.md`. Rules: `C
 
 ## Agent instructions
 - Follow `CONVENTIONS.md` (git flow, Conventional Commits, no AI credit lines in commits, PRs or issues).
-- Never push or open PRs to `main` unless the owner explicitly asks.
+- Never force-push, delete branches, or merge into `main` without the PO's explicit approval. Never push or open PRs to `main` unless the owner explicitly asks.
 - Money is integer minor units plus an ISO 4217 code; never floats.
 - Keep dependencies, RAM use and APK size minimal.
 - Debug root causes before fixing.

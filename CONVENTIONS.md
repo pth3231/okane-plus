@@ -7,7 +7,12 @@
 4. Open a PR from the same feature branch into `main`. PR only, no auto-merge. Include `Closes #<issue>`.
 5. After each release merge, sync `main` back into `develop`.
 
-Neither `main` nor `develop` may be deleted or force-pushed. Feature branches are not auto-deleted.
+Forbidden, for everyone including agents:
+- Force-pushing any branch (`--force`, `--force-with-lease`, `+ref`).
+- Deleting `main`, `develop` or any remote branch. Feature branches are not auto-deleted.
+- Merging into `main` (locally or on GitHub) without the Product Owner's (PO) explicit approval for that merge.
+
+Merging into `develop` is allowed.
 
 ## Issues
 Keep the task and requirement checklists current: update them after every push.
