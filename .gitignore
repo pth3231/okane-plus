@@ -1,0 +1,52 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+web-build/
+.expo/
+*.tsbuildinfo
+coverage/
+
+# Native build output (Expo prebuild generates these)
+android/.gradle/
+android/build/
+android/app/build/
+android/.cxx/
+.gradle/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.map
+
+# Secrets and signing keys: never commit
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p8
+*.p12
+*.pem
+*.key
+google-services.json
+keystore.properties
+credentials.json
+secrets/
+
+# Local data and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+npm-debug.*
+yarn-error.*
+
+# Editor, OS and agent-local files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+.claude/worktrees/
+.claude/settings.local.json
